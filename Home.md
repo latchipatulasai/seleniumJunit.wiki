@@ -1,5 +1,5 @@
 **Topics: **
-WebDriver interface methods:**
+WebDriver interface methods:
 1)get("");
 2)navigate
     a.refresh()
