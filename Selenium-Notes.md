@@ -99,19 +99,6 @@ JUNIT Framework:
 
 Junit is a unit testing framework.
 
-Styles
-
-Heading 1
-
-Select
-
-Editing
-
-Voice
-
-Editor
-
-A
 
 It's providing some annotations. Description is mentioned below:
 
@@ -389,20 +376,6 @@ It will stop the execution wherever test case failed.
 
 It is available in Junit and TestNG both frameworks.
 
-AaBbCcDc
-
-AaBbCcDc
-
-AaBbC
-
-1 Normal
-
-1 No Spac
-
-Heading 1
-
-Styles
-
 2. Soft Assert
 
 Controlled by object of SoftAssert class.
@@ -568,19 +541,11 @@ It will take default value if no parameter is passed or the variable is not foun
 It is used to supply data to a test method. It must return an Object[m][n] where m is for the number of sets of data and n is for the number of parameters to be passed.
 TestNG Attributes:
 
-Editing
 
-Editor
-
-Add
 
 To add more flexibility and customization to the execution flow of test methods, you have attributes of @Test annotation. Let us discuss few of those attributes.
 
-Voice
 
-Attributes
-
-Description
 
 dependsOnMethods
 
